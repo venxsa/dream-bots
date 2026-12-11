@@ -92,5 +92,6 @@ async fn main() -> anyhow::Result<()> {
 ## Disclaimer & credits
 
 - Intended for educational purposes and testing your own servers.
+- I am not responsible for others
 - Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.
 - Block state collision data (`blocks.json`) is sourced from `PrismarineJS/minecraft-data` (MIT).
