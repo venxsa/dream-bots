@@ -1,0 +1,8 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/dream-gravity",
+    "crates/dream-protocols",
+    "crates/dream-player",
+    "crates/dream-bots",
+]

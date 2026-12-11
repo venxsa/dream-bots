@@ -1,0 +1,10 @@
+[package]
+name = "dream-player"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+dream-gravity = { path = "../dream-gravity" }
+dream-protocols = { path = "../dream-protocols" }
+tokio = { version = "1", features = ["full"] }
+anyhow = "1"

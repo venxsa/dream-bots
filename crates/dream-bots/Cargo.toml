@@ -1,0 +1,8 @@
+[package]
+name = "dream-bots"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+dream-player = { path = "../dream-player" }
+tokio = { version = "1", features = ["full"] }
